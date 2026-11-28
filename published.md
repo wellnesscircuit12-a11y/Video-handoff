@@ -10,3 +10,4 @@
 2026-11-15 | Electrolyte drinks: do healthy people need them? | Inside Out | Do You Really Need Electrolytes? #shorts | https://www.youtube.com/watch?v=5h0krIli4VI (private)
 2026-11-16 | Does cold weather cause colds? (viruses do, but cold air weakens nasal defenses) | Inside Out | Can Cold Weather Really Give You a Cold? #shorts | https://www.youtube.com/watch?v=w_5ypsQBuXo (private)
 2026-11-19 | 'Ferritin face' trend: can your face show low iron? (only a blood test can) | Inside Out | Is 'Ferritin Face' Real? #shorts | https://www.youtube.com/watch?v=cZOwU5-0weU (private)
+2026-11-28 | Dark showering: does showering in the dark help you sleep? (warm water + dim light do; 'dark' untested) | Inside Out | Does Showering in the Dark Help You Sleep? #shorts | https://www.youtube.com/watch?v=F1EkipRMzzs (private, Wellness Circuit)
